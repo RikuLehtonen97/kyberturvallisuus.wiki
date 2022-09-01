@@ -47,3 +47,15 @@ Miten usein riski todennäköseisesti realisoituu esim.
 * N. viiden vuoden sisällä -> 1 piste
 * Vuoden-parin välein -> 2 pistettä
 * Useammin -> 3 pistettä
+
+![Riskienevaluointitaulukko](https://github.com/RikuLehtonen97/kyberturvallisuus/blob/main/docs/pics/Riskien%20evaluointi%20kaavio.png)
+
+Organisaation ylin johto määrittelee hyväksyttävän riskin rajat eli kuinka yleinen tai vaikutuksiltaan suuri riski voidaan hyväksyä
+
+## Riskeihin varautuminen
+
+Riskeihin voi [ainakin ISO standardien mukaan] reagoida ainoastaan 3:lla tavalla
+
+* Hyväksytään riski,otetaan tietoisesti riski, koska vahinko on vaaraton tai äärimmäisen harvinainen
+* Pienennetään riski, tehdään varotoimenpiteitä, ettei vahinko sattuisi -> varaudutaan
+* Siirretään riski jonkun muun kannettavaksi -> ulkoistaminen tai vastuuvakuutukset
