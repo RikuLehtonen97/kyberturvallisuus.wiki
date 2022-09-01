@@ -26,4 +26,4 @@ Tiedetään kuka tietojärjestelmiä käyttää ja voidaan osoittaa kuka teki mu
  ->lokijärjestelmät ja sähköinen tunnistus eli autentikaatio (authentication)
 
 # Riskien hallinta
-Tietoturvallisuyuden ylläpito on osa riskien hallintaa
+Tietoturvallisuyuden ylläpito on osa riskien hallintaa. Siihen kuuluu rieskien tunnistaminen (etsiminen), niiden vaikutsten arviointi [mitä vaikuttaa, jos vahinko tapahtuu)
