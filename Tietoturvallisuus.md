@@ -65,3 +65,6 @@ Riskeihin voi [ainakin ISO standardien mukaan] reagoida ainoastaan 3:lla tavalla
 Rasekolla on n. 400 yksittäistä työasemaa, joitakin omia palvelimia sekä pilveen sijoitettuja tietojärjestelmiä. RASEKO:n tietotekniset palvelut ylläpitävät kampusalueen verkkoja. Internet-yhteyksistä vastaa 3 vuoden välein kilpailutettava operaattori.
 
 ![Raseko tietojärjestelmät](https://github.com/RikuLehtonen97/kyberturvallisuus/blob/main/docs/pics/raseko%20tietoj%C3%A4rjestelm%C3%A4t.png)
+
+## Riskikartoitus
+Tehtävänäsi on lähteä ryhmäsi kanssa miettimään riskejä: "mikä tapahtuma voisi vaarantaa tietoturvallisuuden"
