@@ -67,4 +67,8 @@ Rasekolla on n. 400 yksittäistä työasemaa, joitakin omia palvelimia sekä pil
 ![Raseko tietojärjestelmät](https://github.com/RikuLehtonen97/kyberturvallisuus/blob/main/docs/pics/raseko%20tietoj%C3%A4rjestelm%C3%A4t.png)
 
 ## Riskikartoitus
-Tehtävänäsi on lähteä ryhmäsi kanssa miettimään riskejä: "mikä tapahtuma voisi vaarantaa tietoturvallisuuden"
+Tehtävänäsi on lähteä ryhmäsi kanssa miettimään riskejä: 
+* "Mikä tapahtuma voisi vaarantaa tietoturvallisuuden?"
+* "Mihin tietoturvallisuuden osa-alueeseen se vaikuttaisi?"
+
+Kartotuksen apuvälineenä käytetään miellekarttoja (mind map), jolloin tapahtumien [incidents) väliset yhteydet saadaan näkyviin.
