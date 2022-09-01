@@ -24,3 +24,6 @@ Ulkopuoliset henkilöt eivät pääse luvatta käyttämään laitteistoja tai ti
 ## Kiistämättömyys
 Tiedetään kuka tietojärjestelmiä käyttää ja voidaan osoittaa kuka teki muutoksia tietoihin tai katseli niitä.
  ->lokijärjestelmät ja sähköinen tunnistus eli autentikaatio (authentication)
+
+# Riskien hallinta
+Tietoturvallisuyuden ylläpito on osa riskien hallintaa
