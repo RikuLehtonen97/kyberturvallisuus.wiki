@@ -22,3 +22,6 @@ Varmistusten välillä muuttuneet tiedot eivät sisälly varmuuskopoihin. Niiden
 1. vikasietoisilla levyalijärjestelmillä - **RAID** (redundant array of inexpensive Disks), esim. peilaus (mirroring) tai kahdennus (duplexing)
 
 [RAID standardit wikipediasta](https://en.wikipedia.org/wiki/Standard_RAID_levels)
+
+2. Ryvästämällä palvelimia (clustering): samat tiedot tallennetaan useampaan eri palvelimen muodostamaan ryväkseen eli klusteriin. Tiedot voidaan tallentaa samanaikaisesti tai siten, että päivitys tapahtuu yhteen palvelimeen, josta tiedot kopioidaan muihin palvelimiin (replikointi, replication)
+
