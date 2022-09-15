@@ -15,3 +15,5 @@ Palauttaminen:
 Differentiaalivarmistusstrategiassa palautetaan ensin täys varmistus ja sitten viimeinen differentiaalivarmistus. Ajan myötä differentaalivarmistusten ottaminen tarvittava aika kasvaa ja kaikkia järjestelmiä ei voi käyttää silloin, kun varmistusta ollaan ottamassa.
 
 Inkrementiaalivarmistuksessa palautetaan ensin täysvarmistus ja kaikki inkrementaalivarmistukset samassa järjestyksessä kuin ne on otettu. Päivittäiset inkrementaalivarmistuksen vaatima aika pysyy "lyhyenä, mutta palautusaika yleensä pidempi kuin viimeisen differntiaalivarmistuksen tekniikassa.
+
+### Miten hoidetaan varmistusten välillä lisätyt tai muutetut tiedot.
