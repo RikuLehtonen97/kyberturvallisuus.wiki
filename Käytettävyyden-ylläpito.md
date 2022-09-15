@@ -19,4 +19,6 @@ Inkrementiaalivarmistuksessa palautetaan ensin täysvarmistus ja kaikki inkremen
 ### Miten hoidetaan varmistusten välillä lisätyt tai muutetut tiedot.
 
 Varmistusten välillä muuttuneet tiedot eivät sisälly varmuuskopoihin. Niiden säilytystä voidaan turvata:
-1. vikasietoisilla levyalijärjestelmillä - **RAID** (redundant array of inexpensive Disks)
+1. vikasietoisilla levyalijärjestelmillä - **RAID** (redundant array of inexpensive Disks), esim. peilaus (mirroring) tai kahdennus (duplexing)
+
+[RAID standardit](https://en.wikipedia.org/wiki/Standard_RAID_levels)
