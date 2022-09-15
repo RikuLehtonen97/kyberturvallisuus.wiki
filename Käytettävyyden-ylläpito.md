@@ -17,3 +17,6 @@ Differentiaalivarmistusstrategiassa palautetaan ensin täys varmistus ja sitten 
 Inkrementiaalivarmistuksessa palautetaan ensin täysvarmistus ja kaikki inkrementaalivarmistukset samassa järjestyksessä kuin ne on otettu. Päivittäiset inkrementaalivarmistuksen vaatima aika pysyy "lyhyenä, mutta palautusaika yleensä pidempi kuin viimeisen differntiaalivarmistuksen tekniikassa.
 
 ### Miten hoidetaan varmistusten välillä lisätyt tai muutetut tiedot.
+
+Varmistusten välillä muuttuneet tiedot eivät sisälly varmuuskopoihin. Niiden säilytystä voidaan turvata:
+1. vikasietoisilla levyalijärjestelmillä - **RAID** (redundant array of inexpensive Disks)
