@@ -49,6 +49,5 @@ DBAnalysisServices | User |
 DBIntegrationServices | User |		
 DBServer | User |		
 
-
 ## Palomuuri
 Tietokantapalvelimen paikalliseen palomuuriino n tehty säätö `SQL Server`, joka sallii sisääntulevan liikenteen `TCP`-porttiin `1433`.
