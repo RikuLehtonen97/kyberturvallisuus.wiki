@@ -1,5 +1,5 @@
 # SQL server
-Verkkoon on asennettu tietokantapalvelin **DBServer1*, joka käyttää Microsoft SQL Server Standard 2019 tietokantamoottoria.
+Verkkoon on asennettu tietokantapalvelin **DBServer1**, joka käyttää Microsoft SQL Server Standard 2019 tietokantamoottoria.
 
 ---
 
@@ -38,3 +38,6 @@ C:\Program Files\Microsoft SQL Server\150\Setup Bootstrap\Log\20220922_112536\Co
 [SQL server config filu txt muodossa](https://github.com/RikuLehtonen97/kyberturvallisuus/blob/main/docs/SQLServerConfiguration.txt)
 
 ---
+
+## Palomuuri
+Tietokantapalvelimen paikalliseen palomuuriino n tehty säätö `SQL Server`, joka sallii sisääntulevan liikenteen `TCP`-porttiin `1433`.
