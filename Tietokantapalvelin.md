@@ -49,5 +49,7 @@ DBAnalysisServices | User | SQL server analysis |
 DBIntegrationServices | User | SQL integration services (SIS) |	
 DBServer | User | SQL Server Database engine |		
 
+salasana "Q2werty"
+
 ## Palomuuri
 Tietokantapalvelimen paikalliseen palomuuriino n tehty säätö `SQL Server`, joka sallii sisääntulevan liikenteen `TCP`-porttiin `1433`.
