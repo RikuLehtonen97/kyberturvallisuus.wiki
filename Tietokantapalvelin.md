@@ -39,5 +39,16 @@ C:\Program Files\Microsoft SQL Server\150\Setup Bootstrap\Log\20220922_112536\Co
 
 ---
 
+##SQL Server palvelutilit
+Tietokoantapalvelimien keskitettyä hallintaa varten luotiin seuraavat tunnukset:
+
+| Name | Type | Description |
+|---|---|---|
+DBAgent | User |	
+DBAnalysisServices | User |		
+DBIntegrationServices | User |		
+DBServer | User |		
+
+
 ## Palomuuri
 Tietokantapalvelimen paikalliseen palomuuriino n tehty säätö `SQL Server`, joka sallii sisääntulevan liikenteen `TCP`-porttiin `1433`.
