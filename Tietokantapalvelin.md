@@ -44,10 +44,10 @@ Tietokoantapalvelimien keskitettyä hallintaa varten luotiin seuraavat tunnukset
 
 | Name | Type | Description |
 |---|---|---|
-DBAgent | User |	
-DBAnalysisServices | User |		
-DBIntegrationServices | User |		
-DBServer | User |		
+DBAgent | User | hallinta -agentti |
+DBAnalysisServices | User | SQL server analysis |	
+DBIntegrationServices | User | SQL integration services (SIS) |	
+DBServer | User | SQL Server Database engine |		
 
 ## Palomuuri
 Tietokantapalvelimen paikalliseen palomuuriino n tehty säätö `SQL Server`, joka sallii sisääntulevan liikenteen `TCP`-porttiin `1433`.
