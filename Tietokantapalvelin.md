@@ -53,3 +53,10 @@ Kaikkien palvelutunnusten salasana on `Q2werty`.
 
 ## Palomuuri
 Tietokantapalvelimen paikalliseen palomuuriino n tehty säätö `SQL Server`, joka sallii sisääntulevan liikenteen `TCP`-porttiin `1433`.
+
+---
+
+[SQL palomuuri asetus](https://github.com/RikuLehtonen97/kyberturvallisuus/blob/main/docs/SQL%20palomuuri%20asetus.txt)
+
+---
+
