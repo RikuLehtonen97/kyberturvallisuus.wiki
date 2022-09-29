@@ -60,3 +60,17 @@ Tietokantapalvelimen paikalliseen palomuuriino n tehty säätö `SQL Server`, jo
 
 ---
 
+## SQL Server Protokollat
+palvelimella on käytössä seuraavat protokollat:
+Protocol Name | Status
+|---|---|
+Shared Memory | Enabled
+Named Pipes | Enabled
+TCP/IP | Enabled
+
+Management studio ja muut asiakasohjelmistot käyttävät seuraavia protokollia:
+| Name | Order | Enabled |
+|---|---|---|
+Shared Memory | 1 | Enabled
+TCP/IP | 2 | Enabled
+Named Pipes | 3 | Enabled
